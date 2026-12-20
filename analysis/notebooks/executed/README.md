@@ -12,6 +12,8 @@ GitHub 웹에서 바로 결과를 볼 수 있게 한다.
 | `05_A5_할인유형진정성_실행결과.ipynb` | `../05_A5_할인유형진정성.ipynb` | 2026-11-26까지의 `price_history`(mariadb-re) 추출본, 분석 대상 908개 |
 | `02_A2_검색관심_실행결과.ipynb` | `../02_A2_검색관심.ipynb` | 2026-11-29, `price_history`·`games`(mariadb-re) 추출본 + 네이버 검색어 트렌드(NAVER API HUB, 캐시로 실행), 게임 71개·할인 시작 260건 |
 | `08_A8_평가와할인_실행결과.ipynb` | `../08_A8_평가와할인.ipynb` | 2026-11-29, `games`·`game_review_stats`·Steam `price_history`(mariadb-re) 추출본, 출시 1년 이상 유료 게임 752개 |
+| `06_A6_제작사플랫폼전략_실행결과.ipynb` | `../06_A6_제작사플랫폼전략.ipynb` | 2026-11-27, Steam `price_history`(2024-12-07부터)·`games`·`game_platforms`·`game_companies`(mariadb-re) 추출본, 분석 대상 815개 (신작 첫 할인 66개, 콘솔·PC 양쪽 출시 714개) |
+| `07_A7_장르회사가성비_실행결과.ipynb` | `../07_A7_장르회사가성비.ipynb` | 2026-11-27(가을 세일 기간), `prices_current`·`game_time_to_beat`·장르·배급사(mariadb-re) 추출본, 분석 대상 368개 |
 
 * 실행 결과를 고칠 때는 원본 노트북을 실행해서 이 폴더에 덮어쓴다. 여기 파일을 직접 편집하지 않는다.
 * 파일 하나가 1MB를 넘으면 커밋 훅(`check-added-large-files`)이 막는다. 차트가 많으면 `figure.dpi`를 낮춘다.
